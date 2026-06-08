@@ -514,7 +514,7 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 640,
+        "x": 660,
         "y": 80,
         "wires": []
     },
@@ -531,7 +531,7 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 640,
+        "x": 660,
         "y": 180,
         "wires": []
     },
@@ -541,7 +541,7 @@
         "z": "713d1ead15551795",
         "name": "",
         "low": 1,
-        "high": "10",
+        "high": "50",
         "inte": "false",
         "property": "temperatura",
         "x": 320,
